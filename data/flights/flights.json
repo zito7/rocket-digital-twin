@@ -1,0 +1,34 @@
+{
+ "bella_lui_2020": {
+  "name": "Bella Lui",
+  "team": "EPFL Rocket Team",
+  "date": "2020-02-22",
+  "place": "Kaltbrunn, Suisse / Switzerland",
+  "data": "bella_lui_2020.csv",
+  "motor": "AeroTech_K828FJ.eng",
+  "dry_mass_kg": 17.227,
+  "motor_dry_kg": 1.0,
+  "propellant_kg": 1.373,
+  "radius_m": 0.078,
+  "rail_m": 4.2,
+  "inclination_deg": 89.0,
+  "elevation_m": 407.0,
+  "cd_nominal": 0.43
+ },
+ "ndrt_2020": {
+  "name": "NDRT 2020",
+  "team": "Notre Dame Rocketry Team",
+  "date": "2020-02-23",
+  "place": "Indiana, États-Unis / USA",
+  "data": "ndrt_2020.csv",
+  "motor": "Cesaroni_4895L1395-P.eng",
+  "dry_mass_kg": 19.846,
+  "motor_dry_kg": 1.0,
+  "propellant_kg": 2.475,
+  "radius_m": 0.1015,
+  "rail_m": 3.353,
+  "inclination_deg": 90.0,
+  "elevation_m": 206.0,
+  "cd_nominal": 0.44
+ }
+}
